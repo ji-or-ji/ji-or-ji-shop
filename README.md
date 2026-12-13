@@ -44,3 +44,5 @@
 | 管理员通道（Admin Shell） | [GitHub](https://github.com/ji-or-ji/hana-admin-shell) · [Gitee](https://gitee.com/ji-or-ji/hana-admin-shell) | HanaAgent App：给**单个会话**开一个有有效期的管理员（提权）窗口——需要提权的命令交给它跑，UAC 只需点一次，闲置或到达硬上限自动收回。提权进程用隐藏窗口常驻，通信走文件队列（不占端口、不开监听），每个会话一条租约，每条命令留审计。 状态卡能看到谁握着窗口、还剩多久、最近跑过什么。 MIT。 |
 | 麦麦主动私聊 Pro | [GitHub](https://github.com/ji-or-ji/maibot-reach-out) · [Gitee](https://gitee.com/ji-or-ji/maibot-reach-out) | 让麦麦主动找人说话，并且知道自己为什么来：受人所托时带着由头开口，走神时忽然想起某人就说一句。名字支持模糊匹配（剥 emoji、繁简归一、歧义回问），每人每日次数与最小间隔可配，三层名单拦截。 |
 | 是季不是鸡的神秘手册 | [Gitee](https://gitee.com/ji-or-ji/mystic-handbook) | 写给「会聊天但没写过代码」的人：一份十二章的入门指南，加一本按词索取的词典。指南从认识工具讲到什么时候该停手，词条一条一个概念、三条真实语境。索引和互链由脚本全量重算，不手写；指南单向链到词典，词典不往回链。 **进行中，目前只有 Gitee 仓。** |
+
+| 聊天流准入（Chat Guard） | [GitHub](https://github.com/ji-or-ji/maibot-chat-guard) · [Gitee](https://gitee.com/ji-or-ji/maibot-chat-guard) | 挂在入站主链最前端的一道闸：按私聊 QQ 号 / 群号决定放行或丢弃，补上 SnowLuma 适配器缺失的白名单·黑名单能力。默认名单为空即全开放；命中即中止，消息不处理、不回复、不入库。 MIT。 |
