@@ -6,7 +6,7 @@
 
 ## 置物架
 
-是的，这里只是一个置物架，用来存放各种我自己做的一些小玩意。项目大多在 **GitHub** 与 **Gitee** 双仓维护：「链接」列给出 **GitHub 主仓库** 与 **Gitee 镜像**（没有 GitHub 仓的只挂 Gitee）。本店仓库的 Gitee 镜像在 [gitee.com/ji-or-ji/ji-or-ji-shop](https://gitee.com/ji-or-ji/ji-or-ji-shop)。
+是的，这里只是一个置物架，用来存放各种我自己做的一些小玩意。项目大多在 **GitHub** 与 **Gitee** 双仓维护：「链接」列给出 **GitHub 主仓库** 与 **Gitee 镜像**（没有 GitHub 仓的只挂 Gitee）。本店仓库的 Gitee 镜像在 [gitee.com/ji-or-ji/ji-or-ji-shop](https://gitee.com/ji-or-ji/ji-or-ji-shop)。Gitee 仓另在 eventuath 有一面镜像：[hub.eventuath.com](https://hub.eventuath.com/shijibushiji)。
 
 ## 使用说明
 

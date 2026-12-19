@@ -8,7 +8,7 @@ This is 是季不是鸡's little shop — come in and take a rest~
 
 Right, this is just a shelf, holding the little things I have made. Most projects are kept in sync on both **GitHub** and **Gitee**: the "Links" column gives the
 **GitHub primary repository** and the **Gitee mirror** (projects without a GitHub repo carry Gitee only). This shop's own Gitee mirror
-is at [gitee.com/ji-or-ji/ji-or-ji-shop](https://gitee.com/ji-or-ji/ji-or-ji-shop).
+is at [gitee.com/ji-or-ji/ji-or-ji-shop](https://gitee.com/ji-or-ji/ji-or-ji-shop). The Gitee repos are also mirrored on eventuath: [hub.eventuath.com](https://hub.eventuath.com/shijibushiji).
 
 ## How to use
 
