@@ -6,7 +6,7 @@
 
 ## 置物架
 
-是的，这里只是一个置物架，用来存放各种我自己做的一些小玩意。所有项目都在 **GitHub** 与 **Gitee** 双仓维护：「链接」列给出 **GitHub 主仓库** 与 **Gitee 镜像**。「备注」列是该项目的说明。本店仓库的 Gitee 镜像在 [gitee.com/ji-or-ji/ji-or-ji-shop](https://gitee.com/ji-or-ji/ji-or-ji-shop)。
+是的，这里只是一个置物架，用来存放各种我自己做的一些小玩意。项目大多在 **GitHub** 与 **Gitee** 双仓维护：「链接」列给出 **GitHub 主仓库** 与 **Gitee 镜像**（没有 GitHub 仓的只挂 Gitee）。本店仓库的 Gitee 镜像在 [gitee.com/ji-or-ji/ji-or-ji-shop](https://gitee.com/ji-or-ji/ji-or-ji-shop)。
 
 ## 使用说明
 
@@ -44,4 +44,6 @@
 | 麦麦主动私聊 Pro | [GitHub](https://github.com/ji-or-ji/maibot-reach-out) · [Gitee](https://gitee.com/ji-or-ji/maibot-reach-out) | 让麦麦主动找人说话，并且知道自己为什么来：受人所托时带着由头开口，走神时忽然想起某人就说一句。名字支持模糊匹配（剥 emoji、繁简归一、歧义回问），每人每日次数与最小间隔可配，三层名单拦截。 |
 | 是季不是鸡的vibecoding入门指南 | [Gitee](https://gitee.com/ji-or-ji/mystic-handbook) · [eventuath](https://hub.eventuath.com/shijibushiji/mystic-handbook) | 写给「会聊天但没写过代码」的人：一份十二章的入门指南，加一本按词索取的词典。指南从认识工具讲到什么时候该停手，词条一条一个概念、三条真实语境。索引和互链由脚本全量重算，不手写；指南单向链到词典，词典不往回链。 **进行中。** |
 | 聊天流准入（Chat Guard） | [GitHub](https://github.com/ji-or-ji/maibot-chat-guard) · [Gitee](https://gitee.com/ji-or-ji/maibot-chat-guard) | 挂在入站主链最前端的一道闸：按私聊 QQ 号 / 群号决定放行或丢弃，补上 SnowLuma 适配器缺失的白名单·黑名单能力。默认名单为空即全开放；命中即中止，消息不处理、不回复、不入库。 MIT。 |
-| hana-go | [GitHub · core](https://github.com/hana-go/hana-go-core) · [GitHub · app](https://github.com/hana-go/hana-go-app) | 把 HanaAgent 整套搬上 Android：App 自带 arm64 rootfs，PRoot Ubuntu 24.04 + Node 24 里跑完整的 Hana server，装上手机就能用。真机（华为 Android 12）已跑通解压 → 启动 → `/mobile/` → 登录 → 与 DeepSeek 的真实往返；前台服务、息屏 30 分钟在线、强杀后 21.8 秒恢复、工作台看文件与传图都过了。界面正往原生 Jetpack Compose 壳搬：会话列表 / 聊天 / 流式 / 思考与工具折叠已落地，卡片表面与首次初始化在写。壳 fork 自 dsh-go，整体按 AGPL-3.0 发布。 **进行中，只有 GitHub 仓（hana-go 组织）。** |
+| hana-go | [GitHub · core](https://github.com/hana-go/hana-go-core) · [GitHub · app](https://github.com/hana-go/hana-go-app) · [GitHub · engine](https://github.com/hana-go/hana-go-engine) · [Gitee · core](https://gitee.com/hana-go/hana-go-core) · [Gitee · app](https://gitee.com/hana-go/hana-go-app) · [Gitee · engine](https://gitee.com/hana-go/hana-go-engine) | 把 HanaAgent 整套搬上 Android：App 自带 arm64 rootfs，PRoot Ubuntu 24.04 + Node 24 里跑完整的 Hana server，装上手机就能用。真机（华为 Android 12）已跑通解压 → 启动 → `/mobile/` → 登录 → 与 DeepSeek 的真实往返；前台服务、息屏 30 分钟在线、强杀后 21.8 秒恢复、工作台看文件与传图都过了。界面正往原生 Jetpack Compose 壳搬：会话列表 / 聊天 / 流式 / 思考与工具折叠已落地，卡片表面与首次初始化在写。壳 fork 自 dsh-go，整体按 AGPL-3.0 发布。 **进行中。** |
+| keyguard（Git 钩子守卫） | [Gitee](https://gitee.com/ji-or-ji/keyguard) | 四个 git 钩子，提交前、推送前各查一遍，挡密钥和自己的隐私信息：`sk-` / `ghp_` / `AKIA` 这类密钥格式、手机号、身份证号、自己的邮箱与用户名、内网网段；压缩包解开扫，二进制单独提醒，连提交说明和 tag 一起扫。只查这一次改动，全局装一次生效；命中就拦，单行写 `secrets-ok` 放行。**只是提醒不是保险**，正则认格式不认语义。 |
+| OMRC · 不用会员的远程连接 | [GitHub](https://github.com/ji-or-ji/OMRC) · [Gitee](https://gitee.com/ji-or-ji/OMRC) | 局域网 / 公网双模式的远程桌面：安卓控 Win、Win 控 Win。Rust 管字节（协议、UDP + Noise 加密传输、输入模型），平台管纹理（两个客户端共享同一套 Godot 工程）。**设计阶段**，选型已定稿，施工图在 `docs/03-选型定稿.md`。PolyForm Noncommercial 1.0.0。 |
